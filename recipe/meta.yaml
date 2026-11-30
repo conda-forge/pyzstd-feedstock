@@ -1,5 +1,5 @@
 {% set name = "pyzstd" %}
-{% set version = "0.20.0" %}
+{% set version = "0.20.1" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: f6647f7e7026970551f97cafa2340f88b42cb25d0fcffcc3cd93dd78e5f27504
+  sha256: 391dc2042e2a377e562f4d63373d6a2445dcf6cb5ff540488e87445de956e12a
 
 build:
   noarch: python
